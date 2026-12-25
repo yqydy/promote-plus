@@ -1,0 +1,4 @@
+interface:
+  display_name: "光影与交互提示词写作"
+  short_description: "学习白浪的画面与分镜写法、情报马的交互测评题，按主题生成中文提示词"
+  default_prompt: "用 $visual-prompt-writer 把「雨停后的修伞铺」写成一张照片和一支 12 秒短片的提示词，讲讲两版的区别。"
